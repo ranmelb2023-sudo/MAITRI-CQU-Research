@@ -93,6 +93,17 @@ footer strong{font-size:12px}
  .hero{min-height:390px} .hero-inner{width:100%;padding:25px 0}
  .wrap{width:min(100% - 28px,880px)} .hero h1{font-size:40px}
 }
+
+.phd-card{display:block}
+.phd-profile-row{display:flex;align-items:flex-start;gap:14px;margin-top:12px}
+.phd-photo{width:105px;height:125px;object-fit:cover;object-position:center;border-radius:8px;flex:0 0 auto;background:#eef8ff}
+.phd-details h4{font-size:13px;margin:0 0 5px;color:#07549b}
+.phd-details .phd-role{display:block;color:#6b91b3;font-size:11px;margin:0 0 8px}
+.phd-details p{font-size:11px;line-height:1.5;margin:6px 0;color:#315f88}
+.phd-links{display:flex;flex-wrap:wrap;gap:7px 12px;margin-top:8px;font-size:11px;font-weight:700;color:#07549b}
+.phd-links a{text-decoration:underline}
+@media(max-width:600px){.phd-profile-row{gap:11px}.phd-photo{width:92px;height:112px}}
+
 </style>
 </head>
 <body>
@@ -154,7 +165,21 @@ footer strong{font-size:12px}
   <div class="wrap">
     <span class="kicker">TEAMS</span>
     <div class="cards">
-      <article class="card"><div class="card-icon">👤</div><div><h3>PhD Students</h3><strong>Ranjith J</strong><small>PhD Student</small></div></article>
+      <article class="card phd-card">
+        <h3>PhD Students</h3>
+        <div class="phd-profile-row">
+          <img class="phd-photo" src="Ranjith%20J.PNG" alt="Ranjith J, PhD Researcher at CQUniversity">
+          <div class="phd-details">
+            <h4>Ranjith J</h4>
+            <span class="phd-role">PhD Researcher | CQUniversity</span>
+            <p><strong>Research:</strong> Edge-AI enabled with Cyber Security for Fault Detection in Solar Farming.</p>
+            <div class="phd-links">
+              <a href="https://www.linkedin.com/in/ranjith-j-11a725265" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+              <a href="mailto:r.jayaramu@cqu.edu.au">r.jayaramu@cqu.edu.au</a>
+            </div>
+          </div>
+        </div>
+      </article>
       <article class="card"><div class="card-icon">👥</div><div><h3>Master Students</h3><small>Details to be added.</small></div></article>
     </div>
   </div>
