@@ -95,16 +95,18 @@ footer strong{font-size:12px}
 }
 
 #teams .cards{grid-template-columns:1fr}
-.phd-card{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.phd-card{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;align-items:stretch}
 .phd-card > h3{grid-column:1 / -1;margin:0}
 .phd-profile-row{display:flex;align-items:flex-start;gap:14px;margin-top:12px}
 .phd-photo{width:105px;height:125px;object-fit:cover;object-position:center;border-radius:8px;flex:0 0 auto;background:#eef8ff}
-.phd-details{min-width:0;overflow-wrap:anywhere}
 .phd-details h4{font-size:13px;margin:0 0 5px;color:#07549b}
 .phd-details .phd-role{display:block;color:#6b91b3;font-size:11px;margin:0 0 8px}
 .phd-details p{font-size:11px;line-height:1.5;margin:6px 0;color:#315f88}
-.phd-links{display:flex;flex-wrap:wrap;gap:7px 12px;margin-top:8px;font-size:11px;font-weight:700;color:#07549b}
-.phd-links a{text-decoration:underline}
+.phd-details{display:flex;flex-direction:column;align-self:stretch;flex:1;min-width:0;overflow-wrap:anywhere}
+.phd-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:5px; max-width:290px}
+.phd-links a{display:flex;align-items:center;justify-content:center;flex:1 1 105px;min-width:0;padding:7px 8px;background:#07549b;color:#fff;border:1px solid #07549b;border-radius:5px;font-size:11px;font-weight:700;text-decoration:none;transition:background 0.2s, color 0.2s}
+.phd-links a[href^="mailto:"]{flex-basis:150px;background:#fff;color:#07549b}
+.phd-links a:hover{background:#063b70;border-color:#063b70;color:#fff}
 @media(max-width:800px){.phd-card{grid-template-columns:1fr}}
 @media(max-width:600px){.phd-profile-row{gap:11px}.phd-photo{width:92px;height:112px}}
 
